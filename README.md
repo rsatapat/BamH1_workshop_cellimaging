@@ -1,5 +1,7 @@
 # BamH1 Workshop: Cell Imaging & Mechanism-of-Action Classification
 
+**Authors:** [rsatapat](https://github.com/rsatapat), [BrunoSBS](https://github.com/BrunoSBS), [Shrisruti](https://github.com/Shrisruti), OsheenSharma
+
 A workshop built around the [BBBC021](https://bbbc.broadinstitute.org/BBBC021) dataset: MCF-7 breast
 cancer cells imaged after treatment with different compounds, each with a known mechanism of action
 (MoA). The task throughout is: **given images (or features derived from them) of a treated well, predict
